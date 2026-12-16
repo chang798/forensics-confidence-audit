@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "inference_outputs": 3072,
+  "source_groups": 512,
+  "segmentation_rows_reconstructed": 34560,
+  "genuine_FPA_rows_reconstructed": 34560,
+  "selective_rows_checked": 13824,
+  "disjoint_splits": true,
+  "sample_boundary_and_selective_reconstruction": true
+}
